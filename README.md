@@ -6,14 +6,14 @@
 技术栈：Java、Spring Boot、MySQL、Redis、RabbitMQ、Python、HelloAgents、MCP、RAG。
 
 ## Projects
-- [repoguard-java-agent](https://github.com/Nuanyt-1024/repoguard-java-agent) — WIP
-- [local-life-service](https://github.com/Nuanyt-1024/local-life-service) — 本地生活服务平台（商家端 + 用户端）
+- [repoguard-java-agent](https://github.com/Nuanyt/repoguard-java-agent) — WIP
+- [local-life-service](https://github.com/Nuanyt/local-life-service) — 本地生活服务平台（商家端 + 用户端）
 
 ## Writing
 - CSDN：66 篇技术博客，3w+ 阅读（附主页链接）
 
 ## Contact
-- GitHub: [@Nuanyt](https://github.com/Nuanyt-1024)
+- GitHub: [@Nuanyt](https://github.com/Nuanyt)
 - CSDN: [@Nuanyt](https://blog.csdn.net/2401_88612756?spm=1010.2135.3001.5343)
 
 
