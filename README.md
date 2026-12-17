@@ -10,7 +10,7 @@
 - [local-life-service](https://github.com/Nuanyt/local-life-service) — 本地生活服务平台（商家端 + 用户端）
 
 ## Writing
-- CSDN：66 篇技术博客，3w+ 阅读（附主页链接）
+- CSDN：66 篇技术博客，3w+ 阅读 [@Nuanyt](https://blog.csdn.net/2401_88612756?spm=1010.2135.3001.5343)
 
 ## Contact
 - GitHub: [@Nuanyt](https://github.com/Nuanyt)
